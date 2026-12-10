@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapScout – Find images fast</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◎</span>
+      <div>
+        <h1 class="app-name">SnapScout</h1>
+        <p class="tagline">Type a topic, hit Search, and scout great photos in seconds.</p>
+      </div>
+    </div>
+
+    <form id="search-form" class="search-form" role="search">
+      <label for="search-input" class="visually-hidden">Search for images</label>
+      <input type="search" id="search-input" name="query" placeholder="Try “mountains” or “street food”" autocomplete="off">
+      <button type="button" id="clear-btn" class="btn btn-ghost">Clear</button>
+      <button type="submit" id="search-btn" class="btn btn-primary">Search</button>
+    </form>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-labelledby="chips-title">
+      <h2 id="chips-title" class="sidebar-title">Quick picks</h2>
+      <div id="category-chips" class="chips">
+        <button type="button" class="chip">Nature</button>
+        <button type="button" class="chip">Cities</button>
+        <button type="button" class="chip">Animals</button>
+        <button type="button" class="chip">Food</button>
+        <button type="button" class="chip">Space</button>
+      </div>
+    </aside>
+
+    <section class="results-panel" aria-labelledby="results-title">
+      <div class="results-bar">
+        <h2 id="results-title">Results</h2>
+        <p id="result-count" class="result-count">Showing 0 results</p>
+      </div>
+
+      <div id="results" class="results-grid" aria-live="polite"></div>
+
+      <p id="empty-state" class="empty-state">🔍 Search to see results – your images will appear here.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">SnapScout · Part 1: scaffold &amp; UI</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
